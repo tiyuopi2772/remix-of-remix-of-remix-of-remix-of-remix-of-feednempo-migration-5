@@ -1084,17 +1084,8 @@ const newYearEvent = {
   minOrderUnit: "per orang",
 };
 
-/** Talent schedule for the New Year night, in running order; `highlight` marks the headline act. */
-export const newYearRundown: { start: string; end: string; name: string; highlight?: true; pause?: true }[] = [
-  { start: "18.10", end: "19.20", name: "Bajidor", highlight: true },
-  { start: "19.20", end: "19.30", name: "Jeda Salat Isya", pause: true },
-  { start: "19.30", end: "20.00", name: "Bajidor", highlight: true },
-  { start: "20.00", end: "20.30", name: `DJ ${newYearEvent.guest}` },
-  { start: "20.30", end: "21.30", name: newYearEvent.band },
-  { start: "21.30", end: "22.00", name: `DJ ${newYearEvent.guest}` },
-  { start: "22.00", end: "23.00", name: newYearEvent.band },
-  { start: "23.00", end: "Selesai", name: newYearEvent.dj },
-];
+/** Slide 32 promotes only the Bajidor opening act: who, when it starts and after which prayer. */
+export const newYearBajidor = { act: "Bajidor", start: "18.00", after: "Magrib" };
 
 /** Animated version of a slide, laid over the still so reduced motion and failed playback keep the design. */
 function SlideVideo({ src }: { src: string }) {
@@ -1210,7 +1201,7 @@ function MinOrderSlide({ number }: { number: number }) {
 function RundownSlide({ number }: { number: number }) {
   const e = newYearEvent;
   return (
-    <article className="feed-frame" aria-label={`Slide ${number}: Rundown ${e.title} ${e.subtitle} ${e.date}`}>
+    <article className="feed-frame" aria-label={`Slide ${number}: Joged bareng ${newYearBajidor.act}, ${e.title} ${e.subtitle} ${e.date}`}>
       <div className="feed-slide feed-celebration feed-location feed-order feed-rundown">
         <img className="feed-bg" src={orderBackground.url} alt="" width={2160} height={2880} fetchPriority="high" />
         <div className="feed-rundown-scrim" aria-hidden="true" />
@@ -1220,16 +1211,12 @@ function RundownSlide({ number }: { number: number }) {
         </header>
         <div className="feed-rundown-title">
           <small>{e.title} {e.subtitle} {e.year}</small>
-          <h2>Rundown <b>Malam Ini</b></h2>
         </div>
-        <ol className="feed-rundown-list" aria-label="Rundown acara">
-          {newYearRundown.map((item) => (
-            <li key={item.start} className={item.highlight ? "feed-rundown-star" : item.pause ? "feed-rundown-pause" : undefined}>
-              <time>{item.start} <i>–</i> {item.end}</time>
-              <b>{item.name}</b>
-            </li>
-          ))}
-        </ol>
+        <div className="feed-rundown-hero">
+          <h2><span>Joged bareng</span> <b>{newYearBajidor.act}</b></h2>
+          <p>Habis {newYearBajidor.after}</p>
+          <div className="feed-rundown-start"><span>Mulai</span> <time dateTime={newYearBajidor.start.replace(".", ":")}>{newYearBajidor.start}</time></div>
+        </div>
         <div className="feed-location-info">
           <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
           <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
@@ -1263,7 +1250,7 @@ const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
   { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} />, video: orderVideoHd.url, story: orderVideoStory.url },
-  { title: "Rundown New Year", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} /> },
+  { title: "Joged Bareng Bajidor", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} /> },
 ];
 
 function FeedPage() {

@@ -119,5 +119,8 @@
 - [x] Gambar unduhan slide 31 dibuat ulang mengikuti tampilan slide sekarang.
 - [x] Slide 31: video versi story (9:16, 2160x3840) dengan tombol "Video story".
 
-# Slide 32: Rundown New Year
+# Slide 32: Joged bareng Bajidor
 - [x] Slide rundown talent 31 Des 2026, Bajidor ditonjolkan; gambar unduhan, tes, simpan.
+
+- [ ] Slide 32: video Bajidor dengan dua penari Sunda yang tampak asli (permintaan 31 Des 14.01)
+- [x] Slide 32 diubah jadi khusus Bajidor: "Joged bareng Bajidor, habis Magrib, mulai 18.00", tanpa pengisi lain.

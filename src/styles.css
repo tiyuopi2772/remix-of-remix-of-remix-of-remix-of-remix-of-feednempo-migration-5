@@ -1768,16 +1768,11 @@
 .feed-rundown-scrim { position: absolute; inset: 0 0 auto 0; height: calc(520 * var(--u)); background: linear-gradient(180deg, #03051ef2 0%, #03051ed9 55%, #03051e00 100%); pointer-events: none; }
 .feed-rundown-title { position: absolute; top: calc(204 * var(--u)); left: 0; right: 0; display: grid; justify-items: center; text-align: center; }
 .feed-rundown-title small { font-family: var(--font-brand); font-size: calc(26 * var(--u)); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
-.feed-celebration .feed-rundown-title h2 { margin: calc(8 * var(--u)) 0 0; font-family: var(--ny-condensed); font-size: calc(84 * var(--u)); font-weight: 400; line-height: 1; letter-spacing: .03em; text-transform: uppercase; }
-.feed-rundown-title h2 b { font-weight: 400; color: transparent; background: var(--ny-gold); background-clip: text; }
-.feed-celebration ol.feed-rundown-list { position: absolute; top: calc(366 * var(--u)); left: calc(64 * var(--u)); right: calc(64 * var(--u)); margin: 0; padding: calc(6 * var(--u)) 0; list-style: none; display: grid; background: #060a2ee6; border: calc(2 * var(--u)) solid #6fc3ff55; border-radius: calc(28 * var(--u)); overflow: hidden; }
-.feed-rundown-list li { display: grid; grid-template-columns: calc(360 * var(--u)) minmax(0, 1fr); align-items: center; height: calc(92 * var(--u)); padding: 0 calc(44 * var(--u)); }
-.feed-rundown-list li + li { border-top: calc(1.5 * var(--u)) solid #ffffff22; }
-.feed-rundown-list time { font-family: var(--ny-condensed); font-size: calc(42 * var(--u)); line-height: 1; letter-spacing: .03em; color: var(--ny-sky); white-space: nowrap; }
-.feed-rundown-list time i { font-style: normal; opacity: .6; }
-.feed-rundown-list li b { font-family: var(--ny-condensed); font-size: calc(48 * var(--u)); font-weight: 400; line-height: 1; letter-spacing: .02em; text-transform: uppercase; }
-.feed-rundown-list li.feed-rundown-star { height: calc(110 * var(--u)); background: linear-gradient(90deg, #f3c86938, #f3c86908); box-shadow: inset calc(10 * var(--u)) 0 0 #f3c869; }
-.feed-rundown-list li.feed-rundown-star time { font-size: calc(46 * var(--u)); color: #f6d488; }
-.feed-rundown-list li.feed-rundown-star b { font-size: calc(68 * var(--u)); color: transparent; background: var(--ny-gold); background-clip: text; }
-.feed-rundown-list li.feed-rundown-pause { height: calc(62 * var(--u)); }
-.feed-rundown-list li.feed-rundown-pause time, .feed-rundown-list li.feed-rundown-pause b { font-size: calc(32 * var(--u)); color: #ffffff99; }
+.feed-rundown-hero { position: absolute; top: calc(330 * var(--u)); left: calc(96 * var(--u)); right: calc(96 * var(--u)); height: calc(800 * var(--u)); display: grid; align-content: center; justify-items: center; text-align: center; background: #060a2ee6; border: calc(2 * var(--u)) solid #6fc3ff55; border-radius: calc(36 * var(--u)); }
+.feed-celebration .feed-rundown-hero h2 { margin: 0; display: grid; justify-items: center; font-family: var(--ny-condensed); font-weight: 400; line-height: 1; text-transform: uppercase; }
+.feed-rundown-hero h2 span { font-size: calc(70 * var(--u)); letter-spacing: .06em; }
+.feed-rundown-hero h2 b { margin-top: calc(6 * var(--u)); font-size: calc(230 * var(--u)); font-weight: 400; letter-spacing: .02em; color: transparent; background: var(--ny-gold); background-clip: text; }
+.feed-celebration .feed-rundown-hero p { margin: calc(8 * var(--u)) 0 0; font-family: var(--font-brand); font-size: calc(44 * var(--u)); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #d6e4ff; }
+.feed-rundown-start { margin-top: calc(56 * var(--u)); padding-top: calc(44 * var(--u)); width: calc(520 * var(--u)); display: flex; align-items: baseline; justify-content: center; gap: calc(24 * var(--u)); border-top: calc(2 * var(--u)) solid #ffffff33; }
+.feed-rundown-start span { font-family: var(--font-brand); font-size: calc(36 * var(--u)); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--ny-sky); }
+.feed-rundown-start time { font-family: var(--ny-condensed); font-size: calc(120 * var(--u)); line-height: 1; letter-spacing: .02em; }

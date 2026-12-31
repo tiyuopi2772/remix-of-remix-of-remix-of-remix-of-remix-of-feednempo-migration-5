@@ -1,28 +1,15 @@
-import { render, screen, within } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { Index, newYearRundown } from "@/routes/index";
+import { Index } from "@/routes/index";
 
-// Jadwal talent 31 Desember 2026 dari pengguna.
-describe("New Year rundown slide", () => {
-  it("lists the talent schedule in the order and at the times given", () => {
-    expect(newYearRundown.map((item) => `${item.start}-${item.end} ${item.name}`)).toEqual([
-      "18.10-19.20 Bajidor",
-      "19.20-19.30 Jeda Salat Isya",
-      "19.30-20.00 Bajidor",
-      "20.00-20.30 DJ Banai",
-      "20.30-21.30 Radjata",
-      "21.30-22.00 DJ Banai",
-      "22.00-23.00 Radjata",
-      "23.00-Selesai DJ Dityar",
-    ]);
-  });
-
-  it("marks only the Bajidor sessions as the highlight on slide 32", () => {
-    expect(newYearRundown.filter((item) => item.highlight).map((item) => item.name)).toEqual(["Bajidor", "Bajidor"]);
+// Pengguna: slide 32 fokus Bajidor saja, mulai tampil 18.00, joged bareng habis Magrib.
+describe("New Year Bajidor slide", () => {
+  it("invites guests to dance with Bajidor after Magrib from 18.00 and names no other act", () => {
     render(<Index selectedSlide={32} />);
-    const rows = within(screen.getByRole("list", { name: "Rundown acara" })).getAllByRole("listitem");
-    expect(rows).toHaveLength(8);
-    // Pengguna: jangan pakai kata-kata "Sorotan Utama".
-    expect(screen.queryByText(/sorotan utama/i)).toBeNull();
+    const slide = screen.getByRole("article");
+    expect(screen.getByRole("heading", { name: "Joged bareng Bajidor" })).toBeTruthy();
+    expect(slide.textContent).toContain("Habis Magrib");
+    expect(slide.textContent).toContain("Mulai 18.00");
+    expect(slide.textContent).not.toMatch(/Banai|Radjata|Dityar|Sorotan Utama/i);
   });
 });
