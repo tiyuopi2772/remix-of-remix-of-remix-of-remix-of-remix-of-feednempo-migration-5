@@ -129,4 +129,4 @@
 - [x] Slide 32: pastikan hasil unduhan (gambar, video, story) setajam sebelumnya.
 - [x] Slide 32: hapus "Habis Magrib", tambah "Bersama Saduli Ragap" dengan tulisan Saduli dari poster; perbarui unduhan.
 
-- [ ] Slide 32: video Full HD enam detik, gambar, video feed dan story baru.
+- [x] Slide 32: video Full HD enam detik, gambar, video feed dan story baru.

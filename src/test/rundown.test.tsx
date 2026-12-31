@@ -1,8 +1,8 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Index } from "@/routes/index";
-import bajidorVideoHd from "@/assets/nempo-slide-32-video-hd.mp4.asset.json";
-import bajidorVideoStory from "@/assets/nempo-slide-32-video-story.mp4.asset.json";
+import bajidorVideoHd from "@/assets/bajidor-fullhd-feed.mp4.asset.json";
+import bajidorVideoStory from "@/assets/bajidor-fullhd-story.mp4.asset.json";
 
 // Pengguna: slide 32 fokus Bajidor saja, mulai tampil 18.10, bersama Saduli Ragap (tulisan dari poster), tanpa "Habis Magrib".
 describe("New Year Bajidor slide", () => {

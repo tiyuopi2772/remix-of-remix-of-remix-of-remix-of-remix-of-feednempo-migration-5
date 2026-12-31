@@ -67,10 +67,10 @@ import newYearVideoStory from "@/assets/nempo-slide-29-video-hp-story.mp4.asset.
 import orderVideo from "@/assets/nempo-slide-31-video-preview.mp4.asset.json";
 import orderVideoHd from "@/assets/nempo-slide-31-video-hd.mp4.asset.json";
 import orderVideoStory from "@/assets/nempo-slide-31-video-story.mp4.asset.json";
-import bajidorVideo from "@/assets/nempo-slide-32-video-preview.mp4.asset.json";
-import bajidorVideoHd from "@/assets/nempo-slide-32-video-hd.mp4.asset.json";
-import bajidorVideoStory from "@/assets/nempo-slide-32-video-story.mp4.asset.json";
-import bajidorStill from "@/assets/newyear-bajidor-penari.jpg.asset.json";
+import bajidorVideo from "@/assets/bajidor-fullhd-preview.mp4.asset.json";
+import bajidorVideoHd from "@/assets/bajidor-fullhd-feed.mp4.asset.json";
+import bajidorVideoStory from "@/assets/bajidor-fullhd-story.mp4.asset.json";
+import bajidorStill from "@/assets/bajidor-fullhd-still.jpg.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
