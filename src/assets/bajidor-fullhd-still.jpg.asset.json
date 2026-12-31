@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "220811ee-f1a2-437c-b2c7-7dc36cb95f51",
-  "project_id": "0b7f99ff-4af7-438c-addf-f7d08008654a",
-  "url": "/__l5e/assets-v1/220811ee-f1a2-437c-b2c7-7dc36cb95f51/bajidor-fullhd-still.jpg",
-  "r2_key": "a/v1/0b7f99ff-4af7-438c-addf-f7d08008654a/220811ee-f1a2-437c-b2c7-7dc36cb95f51/bajidor-fullhd-still.jpg",
-  "original_filename": "bajidor-fullhd-still.jpg",
-  "size": 687295,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-31T07:50:40Z"
+  "created_at": "2026-12-31T07:50:40Z",
+  "original_filename": "bajidor-fullhd-still.jpg",
+  "project_id": "bdeb2fc4-1264-43f3-8ccf-7060b8ed1596",
+  "r2_key": "a/v1/bdeb2fc4-1264-43f3-8ccf-7060b8ed1596/220811ee-f1a2-437c-b2c7-7dc36cb95f51/bajidor-fullhd-still.jpg",
+  "size": 687295,
+  "url": "/__l5e/assets-v1/220811ee-f1a2-437c-b2c7-7dc36cb95f51/bajidor-fullhd-still.jpg",
+  "version": 1
 }
