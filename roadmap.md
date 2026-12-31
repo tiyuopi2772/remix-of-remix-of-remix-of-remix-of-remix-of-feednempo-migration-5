@@ -128,3 +128,5 @@
 - [x] Slide 32: jam mulai diganti 18.10 di slide, gambar unduhan, video, dan video story.
 - [x] Slide 32: pastikan hasil unduhan (gambar, video, story) setajam sebelumnya.
 - [x] Slide 32: hapus "Habis Magrib", tambah "Bersama Saduli Ragap" dengan tulisan Saduli dari poster; perbarui unduhan.
+
+- [ ] Slide 32: video Full HD enam detik, gambar, video feed dan story baru.
