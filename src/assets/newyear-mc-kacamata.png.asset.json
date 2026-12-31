@@ -1,11 +1,11 @@
 {
-  "asset_id": "4d2b6a6a-51cb-43fa-bfc8-3fcdaf38bce9",
-  "content_type": "image/png",
-  "created_at": "2026-12-30T02:34:22Z",
+  "version": 1,
+  "asset_id": "eaf380a3-06ff-4e10-9806-1ee1323a7c68",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/eaf380a3-06ff-4e10-9806-1ee1323a7c68/newyear-mc-kacamata.png",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/eaf380a3-06ff-4e10-9806-1ee1323a7c68/newyear-mc-kacamata.png",
   "original_filename": "newyear-mc-kacamata.png",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/4d2b6a6a-51cb-43fa-bfc8-3fcdaf38bce9/newyear-mc-kacamata.png",
   "size": 622801,
-  "url": "/__l5e/assets-v1/4d2b6a6a-51cb-43fa-bfc8-3fcdaf38bce9/newyear-mc-kacamata.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-31T04:18:10Z"
 }

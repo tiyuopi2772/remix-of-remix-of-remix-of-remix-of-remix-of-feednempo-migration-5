@@ -17,10 +17,10 @@
     },
     {
       "capability": "CDN assets",
-      "source": "59 src/assets/*.asset.json pointers owned by source Lovable project f4b00634-2507-4543-81e4-eaabd1821dda",
-      "outcome": "migrate (re-upload to this project)",
-      "status": "pending",
-      "next_action": "need the published URL of the source project (or the original files) to download the bytes; preview/CDN of the source returns 401"
+      "source": "59 src/assets/*.asset.json pointers of the source project, downloaded from its published site new-year-place-motion.lovable.app",
+      "outcome": "re-uploaded to this project, sizes match",
+      "status": "verified",
+      "next_action": null
     },
     {
       "capability": "schema",
@@ -87,17 +87,17 @@
     },
     {
       "capability": "cutover",
-      "source": "source published URL unknown",
+      "source": "source published at new-year-place-motion.lovable.app",
       "outcome": "user decision",
       "status": "pending",
       "next_action": "publish this project when ready"
     },
     {
       "capability": "verification",
-      "source": "22 vitest tests pass, build OK; slide images in browser unverified until CDN assets are re-uploaded",
+      "source": "22 vitest tests pass, build OK, all 31 slides load with no failed image or request in the browser",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "re-check all slides after asset re-upload"
+      "status": "verified",
+      "next_action": null
     }
   ]
 }

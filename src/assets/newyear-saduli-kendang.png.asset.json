@@ -1,11 +1,11 @@
 {
-  "asset_id": "97cd9fe9-3184-4c99-8aec-bbf82df2cee1",
-  "content_type": "image/png",
-  "created_at": "2026-12-30T01:01:58Z",
+  "version": 1,
+  "asset_id": "b6e52bc1-10ce-42ad-b90b-7df5f7ac1d33",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/b6e52bc1-10ce-42ad-b90b-7df5f7ac1d33/newyear-saduli-kendang.png",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/b6e52bc1-10ce-42ad-b90b-7df5f7ac1d33/newyear-saduli-kendang.png",
   "original_filename": "newyear-saduli-kendang.png",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/97cd9fe9-3184-4c99-8aec-bbf82df2cee1/newyear-saduli-kendang.png",
   "size": 1806599,
-  "url": "/__l5e/assets-v1/97cd9fe9-3184-4c99-8aec-bbf82df2cee1/newyear-saduli-kendang.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-31T04:18:11Z"
 }

@@ -1,11 +1,11 @@
 {
-  "asset_id": "faf0b0a6-9b8c-452c-b0e3-c43420b5d5c3",
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-29T17:23:48Z",
+  "version": 1,
+  "asset_id": "1d10378b-5c26-4f6b-b201-523fe73e5af5",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/1d10378b-5c26-4f6b-b201-523fe73e5af5/nempo-ggs-meme-totok-masker.jpg",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/1d10378b-5c26-4f6b-b201-523fe73e5af5/nempo-ggs-meme-totok-masker.jpg",
   "original_filename": "nempo-ggs-meme-totok-masker.jpg",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/faf0b0a6-9b8c-452c-b0e3-c43420b5d5c3/nempo-ggs-meme-totok-masker.jpg",
   "size": 510199,
-  "url": "/__l5e/assets-v1/faf0b0a6-9b8c-452c-b0e3-c43420b5d5c3/nempo-ggs-meme-totok-masker.jpg",
-  "version": 1
+  "content_type": "image/jpeg",
+  "created_at": "2026-12-31T04:18:07Z"
 }

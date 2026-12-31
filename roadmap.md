@@ -110,5 +110,5 @@
 
 # Migrasi dari GitHub (tionmarketing-jpg/feednempo)
 - [x] Salin kode, 31 slide, gambar unduhan, dan tes; tes lulus.
-- [ ] Unggah ulang 59 foto/video slide (src/assets) ke proyek ini — menunggu alamat situs asal yang sudah dipublikasikan atau berkas aslinya.
-- [ ] Periksa semua slide di browser setelah foto/video terpasang.
+- [x] Unggah ulang 59 foto/video slide (src/assets) ke proyek ini (dari new-year-place-motion.lovable.app).
+- [x] Periksa semua slide di browser setelah foto/video terpasang.

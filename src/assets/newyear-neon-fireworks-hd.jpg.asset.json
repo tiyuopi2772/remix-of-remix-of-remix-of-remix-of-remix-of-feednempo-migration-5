@@ -1,11 +1,11 @@
 {
-  "asset_id": "e93587a5-feff-4b5e-a03f-f87b41666672",
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-30T06:41:53Z",
+  "version": 1,
+  "asset_id": "3c84ffc3-c80d-486e-b09d-d3d2e9a6cd50",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/3c84ffc3-c80d-486e-b09d-d3d2e9a6cd50/newyear-neon-fireworks-hd.jpg",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/3c84ffc3-c80d-486e-b09d-d3d2e9a6cd50/newyear-neon-fireworks-hd.jpg",
   "original_filename": "newyear-neon-fireworks-hd.jpg",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/e93587a5-feff-4b5e-a03f-f87b41666672/newyear-neon-fireworks-hd.jpg",
   "size": 1429777,
-  "url": "/__l5e/assets-v1/e93587a5-feff-4b5e-a03f-f87b41666672/newyear-neon-fireworks-hd.jpg",
-  "version": 1
+  "content_type": "image/jpeg",
+  "created_at": "2026-12-31T04:18:10Z"
 }

@@ -1,11 +1,11 @@
 {
-  "asset_id": "8b7aa441-f0ae-441a-83dd-26990dba9cbf",
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-29T17:23:49Z",
+  "version": 1,
+  "asset_id": "5bcf28a0-a600-43f8-be8b-af3ed9fc92e9",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/5bcf28a0-a600-43f8-be8b-af3ed9fc92e9/nempo-tahun-baru-bg.jpg",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/5bcf28a0-a600-43f8-be8b-af3ed9fc92e9/nempo-tahun-baru-bg.jpg",
   "original_filename": "nempo-tahun-baru-bg.jpg",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/8b7aa441-f0ae-441a-83dd-26990dba9cbf/nempo-tahun-baru-bg.jpg",
   "size": 275524,
-  "url": "/__l5e/assets-v1/8b7aa441-f0ae-441a-83dd-26990dba9cbf/nempo-tahun-baru-bg.jpg",
-  "version": 1
+  "content_type": "image/jpeg",
+  "created_at": "2026-12-31T04:18:09Z"
 }

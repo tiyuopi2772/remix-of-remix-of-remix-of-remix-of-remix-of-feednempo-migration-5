@@ -1,11 +1,11 @@
 {
-  "asset_id": "d552e3de-aeaf-40d9-8b31-1a5e880f2cd2",
-  "content_type": "video/mp4",
-  "created_at": "2026-12-29T17:23:49Z",
+  "version": 1,
+  "asset_id": "102c2af3-c688-488a-884e-1bd7cf8d5c06",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/102c2af3-c688-488a-884e-1bd7cf8d5c06/nempo-slide-18-video.mp4",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/102c2af3-c688-488a-884e-1bd7cf8d5c06/nempo-slide-18-video.mp4",
   "original_filename": "nempo-slide-18-video.mp4",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/d552e3de-aeaf-40d9-8b31-1a5e880f2cd2/nempo-slide-18-video.mp4",
   "size": 3347562,
-  "url": "/__l5e/assets-v1/d552e3de-aeaf-40d9-8b31-1a5e880f2cd2/nempo-slide-18-video.mp4",
-  "version": 1
+  "content_type": "video/mp4",
+  "created_at": "2026-12-31T04:18:09Z"
 }

@@ -1,11 +1,11 @@
 {
-  "asset_id": "b37933e1-62c9-41a6-9591-cd33ac9e1817",
-  "content_type": "image/png",
-  "created_at": "2026-12-29T17:23:50Z",
+  "version": 1,
+  "asset_id": "9ee88bc8-72af-4b47-a568-031d0ccdf546",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/9ee88bc8-72af-4b47-a568-031d0ccdf546/newyear-singer.png",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/9ee88bc8-72af-4b47-a568-031d0ccdf546/newyear-singer.png",
   "original_filename": "newyear-singer.png",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/b37933e1-62c9-41a6-9591-cd33ac9e1817/newyear-singer.png",
   "size": 618670,
-  "url": "/__l5e/assets-v1/b37933e1-62c9-41a6-9591-cd33ac9e1817/newyear-singer.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-31T04:18:11Z"
 }

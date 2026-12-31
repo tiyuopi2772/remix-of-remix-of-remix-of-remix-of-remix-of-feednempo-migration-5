@@ -1,11 +1,11 @@
 {
-  "asset_id": "07569362-38a8-4435-9f00-ffb65fb4f29e",
-  "content_type": "video/mp4",
-  "created_at": "2026-12-30T08:30:02Z",
+  "version": 1,
+  "asset_id": "5f5120c1-c36f-4350-b875-e673ebec91c3",
+  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
+  "url": "/__l5e/assets-v1/5f5120c1-c36f-4350-b875-e673ebec91c3/nempo-slide-30-kubus-hd.mp4",
+  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/5f5120c1-c36f-4350-b875-e673ebec91c3/nempo-slide-30-kubus-hd.mp4",
   "original_filename": "nempo-slide-30-kubus-hd.mp4",
-  "project_id": "f4b00634-2507-4543-81e4-eaabd1821dda",
-  "r2_key": "a/v1/f4b00634-2507-4543-81e4-eaabd1821dda/07569362-38a8-4435-9f00-ffb65fb4f29e/nempo-slide-30-kubus-hd.mp4",
   "size": 59229480,
-  "url": "/__l5e/assets-v1/07569362-38a8-4435-9f00-ffb65fb4f29e/nempo-slide-30-kubus-hd.mp4",
-  "version": 1
+  "content_type": "video/mp4",
+  "created_at": "2026-12-31T04:18:10Z"
 }
