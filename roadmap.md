@@ -132,3 +132,5 @@
 - [x] Slide 32: video Full HD enam detik, gambar, video feed dan story baru.
 
 - [x] Slide 32: gaya awal dengan jarak penari lebih jauh, Full HD; cek gambar, video dan story.
+
+- [ ] Slide 32: joged Sunda 9 detik, perbarui pratinjau dan tiga unduhan.
