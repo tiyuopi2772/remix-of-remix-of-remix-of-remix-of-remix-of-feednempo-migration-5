@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "53d66c24-93b6-4540-bf54-b152f3465f1a",
-  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
-  "url": "/__l5e/assets-v1/53d66c24-93b6-4540-bf54-b152f3465f1a/nempo-ggs-meme-sampul-cium-ketek.jpg",
-  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/53d66c24-93b6-4540-bf54-b152f3465f1a/nempo-ggs-meme-sampul-cium-ketek.jpg",
-  "original_filename": "nempo-ggs-meme-sampul-cium-ketek.jpg",
-  "size": 540998,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-31T04:18:07Z"
+  "created_at": "2026-12-31T04:18:07Z",
+  "original_filename": "nempo-ggs-meme-sampul-cium-ketek.jpg",
+  "project_id": "2970c4e0-1c3f-47e1-b90a-7b16af9779b7",
+  "r2_key": "a/v1/2970c4e0-1c3f-47e1-b90a-7b16af9779b7/53d66c24-93b6-4540-bf54-b152f3465f1a/nempo-ggs-meme-sampul-cium-ketek.jpg",
+  "size": 540998,
+  "url": "/__l5e/assets-v1/53d66c24-93b6-4540-bf54-b152f3465f1a/nempo-ggs-meme-sampul-cium-ketek.jpg",
+  "version": 1
 }

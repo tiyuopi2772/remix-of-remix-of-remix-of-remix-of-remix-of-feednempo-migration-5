@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "311c6840-fe44-428d-a726-83c35b73a93e",
-  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
-  "url": "/__l5e/assets-v1/311c6840-fe44-428d-a726-83c35b73a93e/newyear-saduli-kaligrafi.png",
-  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/311c6840-fe44-428d-a726-83c35b73a93e/newyear-saduli-kaligrafi.png",
-  "original_filename": "newyear-saduli-kaligrafi.png",
-  "size": 179820,
   "content_type": "image/png",
-  "created_at": "2026-12-31T04:18:11Z"
+  "created_at": "2026-12-31T04:18:11Z",
+  "original_filename": "newyear-saduli-kaligrafi.png",
+  "project_id": "2970c4e0-1c3f-47e1-b90a-7b16af9779b7",
+  "r2_key": "a/v1/2970c4e0-1c3f-47e1-b90a-7b16af9779b7/311c6840-fe44-428d-a726-83c35b73a93e/newyear-saduli-kaligrafi.png",
+  "size": 179820,
+  "url": "/__l5e/assets-v1/311c6840-fe44-428d-a726-83c35b73a93e/newyear-saduli-kaligrafi.png",
+  "version": 1
 }

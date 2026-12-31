@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "ab47e839-b476-41d5-ac4a-b90c0f7fe9be",
-  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
-  "url": "/__l5e/assets-v1/ab47e839-b476-41d5-ac4a-b90c0f7fe9be/nempo-pendaftaran-bg.jpg",
-  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/ab47e839-b476-41d5-ac4a-b90c0f7fe9be/nempo-pendaftaran-bg.jpg",
-  "original_filename": "nempo-pendaftaran-bg.jpg",
-  "size": 268204,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-31T04:18:08Z"
+  "created_at": "2026-12-31T04:18:08Z",
+  "original_filename": "nempo-pendaftaran-bg.jpg",
+  "project_id": "2970c4e0-1c3f-47e1-b90a-7b16af9779b7",
+  "r2_key": "a/v1/2970c4e0-1c3f-47e1-b90a-7b16af9779b7/ab47e839-b476-41d5-ac4a-b90c0f7fe9be/nempo-pendaftaran-bg.jpg",
+  "size": 268204,
+  "url": "/__l5e/assets-v1/ab47e839-b476-41d5-ac4a-b90c0f7fe9be/nempo-pendaftaran-bg.jpg",
+  "version": 1
 }

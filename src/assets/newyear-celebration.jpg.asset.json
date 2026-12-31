@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "2ab5efd5-f578-4ff5-b4f0-cbb318845b41",
-  "project_id": "9ec27fa3-c378-4343-bb44-5cd182c2d6db",
-  "url": "/__l5e/assets-v1/2ab5efd5-f578-4ff5-b4f0-cbb318845b41/newyear-celebration.jpg",
-  "r2_key": "a/v1/9ec27fa3-c378-4343-bb44-5cd182c2d6db/2ab5efd5-f578-4ff5-b4f0-cbb318845b41/newyear-celebration.jpg",
-  "original_filename": "newyear-celebration.jpg",
-  "size": 294546,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-31T04:18:09Z"
+  "created_at": "2026-12-31T04:18:09Z",
+  "original_filename": "newyear-celebration.jpg",
+  "project_id": "2970c4e0-1c3f-47e1-b90a-7b16af9779b7",
+  "r2_key": "a/v1/2970c4e0-1c3f-47e1-b90a-7b16af9779b7/2ab5efd5-f578-4ff5-b4f0-cbb318845b41/newyear-celebration.jpg",
+  "size": 294546,
+  "url": "/__l5e/assets-v1/2ab5efd5-f578-4ff5-b4f0-cbb318845b41/newyear-celebration.jpg",
+  "version": 1
 }
