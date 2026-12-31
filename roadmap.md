@@ -131,4 +131,4 @@
 
 - [x] Slide 32: video Full HD enam detik, gambar, video feed dan story baru.
 
-- [ ] Slide 32: gaya awal dengan jarak penari lebih jauh, Full HD; cek gambar, video dan story.
+- [x] Slide 32: gaya awal dengan jarak penari lebih jauh, Full HD; cek gambar, video dan story.
