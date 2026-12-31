@@ -1213,6 +1213,7 @@ function RundownSlide({ number }: { number: number }) {
     <article className="feed-frame" aria-label={`Slide ${number}: Rundown ${e.title} ${e.subtitle} ${e.date}`}>
       <div className="feed-slide feed-celebration feed-location feed-order feed-rundown">
         <img className="feed-bg" src={orderBackground.url} alt="" width={2160} height={2880} fetchPriority="high" />
+        <div className="feed-rundown-scrim" aria-hidden="true" />
         <header className="feed-celebration-header">
           <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
