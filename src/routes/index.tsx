@@ -1085,15 +1085,15 @@ const newYearEvent = {
 };
 
 /** Talent schedule for the New Year night, in running order; `highlight` marks the headline act. */
-export const newYearRundown: { start: string; end: string; name: string; note: string; highlight?: true; pause?: true }[] = [
-  { start: "18.10", end: "19.20", name: "Bajidor", note: `${newYearEvent.group} membuka malam pesta`, highlight: true },
-  { start: "19.20", end: "19.30", name: "Jeda Salat Isya", note: "Rehat sejenak", pause: true },
-  { start: "19.30", end: "20.00", name: "Bajidor", note: "Sesi kedua, panggung makin panas", highlight: true },
-  { start: "20.00", end: "20.30", name: `DJ ${newYearEvent.guest}`, note: "Set pembuka lantai dansa" },
-  { start: "20.30", end: "21.30", name: newYearEvent.band, note: "Live music sesi pertama" },
-  { start: "21.30", end: "22.00", name: `DJ ${newYearEvent.guest}`, note: "Set kedua, tempo naik" },
-  { start: "22.00", end: "23.00", name: newYearEvent.band, note: "Live music sesi kedua" },
-  { start: "23.00", end: "Selesai", name: newYearEvent.dj, note: "Pesta puncak menyambut 2027" },
+export const newYearRundown: { start: string; end: string; name: string; highlight?: true; pause?: true }[] = [
+  { start: "18.10", end: "19.20", name: "Bajidor", highlight: true },
+  { start: "19.20", end: "19.30", name: "Jeda Salat Isya", pause: true },
+  { start: "19.30", end: "20.00", name: "Bajidor", highlight: true },
+  { start: "20.00", end: "20.30", name: `DJ ${newYearEvent.guest}` },
+  { start: "20.30", end: "21.30", name: newYearEvent.band },
+  { start: "21.30", end: "22.00", name: `DJ ${newYearEvent.guest}` },
+  { start: "22.00", end: "23.00", name: newYearEvent.band },
+  { start: "23.00", end: "Selesai", name: newYearEvent.dj },
 ];
 
 /** Animated version of a slide, laid over the still so reduced motion and failed playback keep the design. */
@@ -1225,11 +1225,7 @@ function RundownSlide({ number }: { number: number }) {
           {newYearRundown.map((item) => (
             <li key={item.start} className={item.highlight ? "feed-rundown-star" : item.pause ? "feed-rundown-pause" : undefined}>
               <time>{item.start} <i>–</i> {item.end}</time>
-              <div>
-                <b>{item.name}</b>
-                <span>{item.note}</span>
-              </div>
-              {item.highlight ? <em>★ Sorotan Utama</em> : null}
+              <b>{item.name}</b>
             </li>
           ))}
         </ol>

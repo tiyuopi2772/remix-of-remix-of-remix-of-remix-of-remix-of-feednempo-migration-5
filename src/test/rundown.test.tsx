@@ -22,7 +22,7 @@ describe("New Year rundown slide", () => {
     render(<Index selectedSlide={32} />);
     const rows = within(screen.getByRole("list", { name: "Rundown acara" })).getAllByRole("listitem");
     expect(rows).toHaveLength(8);
-    const marked = rows.filter((row) => within(row).queryByText("★ Sorotan Utama"));
-    expect(marked.map((row) => within(row).getByText("Bajidor").textContent)).toEqual(["Bajidor", "Bajidor"]);
+    // Pengguna: jangan pakai kata-kata "Sorotan Utama".
+    expect(screen.queryByText(/sorotan utama/i)).toBeNull();
   });
 });
