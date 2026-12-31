@@ -117,3 +117,4 @@
 - [x] Buat video animasi slide 31 (2160x2880, 10 detik, tanpa musik).
 - [x] Pasang di slide 31: versi pratinjau 1080x1440 diputar di slide, versi HD lewat tombol "Download video"; tes ditambah.
 - [x] Gambar unduhan slide 31 dibuat ulang mengikuti tampilan slide sekarang.
+- [ ] Slide 31: video versi story (9:16, 2160x3840) dengan tombol "Video story"; sedang dirender, lalu dipasang dan diuji.
