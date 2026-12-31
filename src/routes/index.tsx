@@ -69,6 +69,7 @@ import orderVideoHd from "@/assets/nempo-slide-31-video-hd.mp4.asset.json";
 import orderVideoStory from "@/assets/nempo-slide-31-video-story.mp4.asset.json";
 import bajidorVideo from "@/assets/nempo-slide-32-video-preview.mp4.asset.json";
 import bajidorVideoHd from "@/assets/nempo-slide-32-video-hd.mp4.asset.json";
+import bajidorVideoStory from "@/assets/nempo-slide-32-video-story.mp4.asset.json";
 import bajidorStill from "@/assets/newyear-bajidor-penari.jpg.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
@@ -1087,8 +1088,8 @@ const newYearEvent = {
   minOrderUnit: "per orang",
 };
 
-/** Slide 32 promotes only the Bajidor opening act: who, when it starts and after which prayer. */
-export const newYearBajidor = { act: "Bajidor", start: "18.00", after: "Magrib" };
+/** Slide 32 promotes only the Bajidor opening act: who performs and when it starts. */
+export const newYearBajidor = { act: "Bajidor", start: "18.10" };
 
 /** Animated version of a slide, laid over the still so reduced motion and failed playback keep the design. */
 function SlideVideo({ src }: { src: string }) {
@@ -1216,7 +1217,8 @@ function RundownSlide({ number }: { number: number }) {
         <div className="feed-rundown-hero">
           <small>{e.title} {e.subtitle} {e.year}</small>
           <h2><span>Joged bareng</span> <b>{newYearBajidor.act}</b></h2>
-          <p>Habis {newYearBajidor.after} <i aria-hidden="true">·</i> <span>Mulai</span> <time dateTime={newYearBajidor.start.replace(".", ":")}>{newYearBajidor.start}</time></p>
+          <p className="feed-rundown-with"><span>Bersama</span> <img src={newYearSaduliTulisan.url} alt={e.group} width={1000} height={285} /></p>
+          <p><span>Mulai</span> <time dateTime={newYearBajidor.start.replace(".", ":")}>{newYearBajidor.start}</time></p>
         </div>
         <div className="feed-location-info">
           <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
@@ -1251,7 +1253,7 @@ const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
   { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} />, video: orderVideoHd.url, story: orderVideoStory.url },
-  { title: "Joged Bareng Bajidor", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} />, video: bajidorVideoHd.url },
+  { title: "Joged Bareng Bajidor", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} />, video: bajidorVideoHd.url, story: bajidorVideoStory.url },
 ];
 
 function FeedPage() {

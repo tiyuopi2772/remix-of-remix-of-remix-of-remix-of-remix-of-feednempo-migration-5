@@ -1766,12 +1766,13 @@
 
 /* Slide 32: New Year rundown. Scoped to .feed-rundown-*. */
 .feed-rundown > .feed-celebration-video { z-index: 0; }
-.feed-rundown-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, #03051ecc 0%, #03051e00 17%, #03051e00 50%, #03051ee6 66%, #03051ef7 100%); pointer-events: none; }
-.feed-rundown-hero { position: absolute; top: calc(880 * var(--u)); left: calc(72 * var(--u)); right: calc(72 * var(--u)); display: grid; justify-items: center; text-align: center; }
+.feed-rundown-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, #03051ecc 0%, #03051e00 17%, #03051e00 45%, #03051ee6 61%, #03051ef7 100%); pointer-events: none; }
+.feed-rundown-hero { position: absolute; top: calc(786 * var(--u)); left: calc(72 * var(--u)); right: calc(72 * var(--u)); display: grid; justify-items: center; text-align: center; }
 .feed-rundown-hero small { font-family: var(--font-brand); font-size: calc(24 * var(--u)); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
 .feed-celebration .feed-rundown-hero h2 { margin: calc(10 * var(--u)) 0 0; display: grid; justify-items: center; font-family: var(--ny-condensed); font-weight: 400; line-height: 1; text-transform: uppercase; }
 .feed-rundown-hero h2 span { font-size: calc(52 * var(--u)); letter-spacing: .08em; }
 .feed-rundown-hero h2 b { margin-top: calc(2 * var(--u)); font-size: calc(150 * var(--u)); font-weight: 400; letter-spacing: .02em; color: transparent; background: var(--ny-gold); background-clip: text; }
 .feed-celebration .feed-rundown-hero p { margin: calc(6 * var(--u)) 0 0; display: flex; align-items: baseline; gap: calc(14 * var(--u)); font-family: var(--font-brand); font-size: calc(34 * var(--u)); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #d6e4ff; }
-.feed-rundown-hero p i { font-style: normal; opacity: .6; }
+.feed-celebration .feed-rundown-hero p.feed-rundown-with { margin-top: calc(2 * var(--u)); align-items: center; gap: calc(22 * var(--u)); font-size: calc(30 * var(--u)); }
+.feed-rundown-with img { width: auto; height: calc(92 * var(--u)); filter: drop-shadow(0 calc(4 * var(--u)) calc(10 * var(--u)) #000a); }
 .feed-rundown-hero p time { font-weight: 800; color: #fff; }

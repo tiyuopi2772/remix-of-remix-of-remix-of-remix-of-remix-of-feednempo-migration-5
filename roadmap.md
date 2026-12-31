@@ -124,3 +124,7 @@
 
 - [x] Slide 32: video Bajidor dengan dua penari Sunda yang tampak asli (permintaan 31 Des 14.01)
 - [x] Slide 32 diubah jadi khusus Bajidor: "Joged bareng Bajidor, habis Magrib, mulai 18.00", tanpa pengisi lain.
+- [x] Slide 32: video versi story (9:16, 2160x3840) dengan tombol "Video story".
+- [x] Slide 32: jam mulai diganti 18.10 di slide, gambar unduhan, video, dan video story.
+- [x] Slide 32: pastikan hasil unduhan (gambar, video, story) setajam sebelumnya.
+- [x] Slide 32: hapus "Habis Magrib", tambah "Bersama Saduli Ragap" dengan tulisan Saduli dari poster; perbarui unduhan.
