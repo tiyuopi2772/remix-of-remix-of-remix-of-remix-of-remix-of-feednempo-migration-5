@@ -114,5 +114,6 @@
 - [x] Periksa semua slide di browser setelah foto/video terpasang.
 
 # Video slide 31 (Minimal Order)
-- [ ] Buat video animasi slide 31 (2160x2880, 10 detik, tanpa musik) — sedang dirender, hasil di /mnt/documents/videos/nempo-slide-31-video-hd.mp4.
-- [ ] Pasang di slide 31: versi pratinjau 1080x1440 diputar di slide, versi HD lewat tombol "Download video"; tambah tes; simpan.
+- [x] Buat video animasi slide 31 (2160x2880, 10 detik, tanpa musik).
+- [x] Pasang di slide 31: versi pratinjau 1080x1440 diputar di slide, versi HD lewat tombol "Download video"; tes ditambah.
+- [x] Gambar unduhan slide 31 dibuat ulang mengikuti tampilan slide sekarang.

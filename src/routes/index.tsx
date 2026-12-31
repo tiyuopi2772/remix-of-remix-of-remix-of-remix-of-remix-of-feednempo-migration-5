@@ -64,6 +64,8 @@ import orderCoffee from "@/assets/newyear-order-kopi.png.asset.json";
 import orderDrinks from "@/assets/newyear-order-minuman.png.asset.json";
 import orderDisco from "@/assets/newyear-disko.png.asset.json";
 import newYearVideoStory from "@/assets/nempo-slide-29-video-hp-story.mp4.asset.json";
+import orderVideo from "@/assets/nempo-slide-31-video-preview.mp4.asset.json";
+import orderVideoHd from "@/assets/nempo-slide-31-video-hd.mp4.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
@@ -1186,6 +1188,7 @@ function MinOrderSlide({ number }: { number: number }) {
           <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
         </div>
         <p className="feed-location-contact">Info & reservasi <strong>{e.contact}</strong></p>
+        <SlideVideo src={orderVideo.url} />
       </div>
     </article>
   );
@@ -1213,7 +1216,7 @@ const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of
   { title: "Kalian Mau Treatment Apa?", content: <AskSlide number={MEME_FIRST_SLIDE + ggsMemes.length} /> },
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
-  { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} /> },
+  { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} />, video: orderVideoHd.url },
 ];
 
 function FeedPage() {
