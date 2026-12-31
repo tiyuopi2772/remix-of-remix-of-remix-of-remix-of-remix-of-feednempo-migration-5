@@ -23,7 +23,7 @@ describe("New Year slide performers", () => {
     expect(link.getAttribute("download")).toBe("nempo-slide-29.mp4");
   });
 
-  it("offers a separate story-format video on the New Year slide only", () => {
+  it("offers a separate story-format video on the New Year slide, not on the location slide", () => {
     const { unmount } = render(<Index selectedSlide={29} />);
     const link = screen.getByRole("link", { name: "Video story" });
     expect(link.getAttribute("href")).toMatch(/story\.mp4$/);

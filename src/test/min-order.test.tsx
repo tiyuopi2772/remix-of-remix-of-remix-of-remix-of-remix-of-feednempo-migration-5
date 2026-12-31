@@ -2,6 +2,7 @@ import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Index } from "@/routes/index";
 import orderVideoHd from "@/assets/nempo-slide-31-video-hd.mp4.asset.json";
+import orderVideoStory from "@/assets/nempo-slide-31-video-story.mp4.asset.json";
 
 // Malam New Year di Good Story Cafe: minimal order Rp100.000 per orang.
 describe("New Year minimum order slide", () => {
@@ -21,5 +22,13 @@ describe("New Year minimum order slide", () => {
     expect(link.getAttribute("href")).toBe(orderVideoHd.url);
     expect(src).not.toBe(orderVideoHd.url);
     expect(link.getAttribute("download")).toBe("nempo-slide-31.mp4");
+  });
+
+  it("offers a separate story-format video for the minimum order slide", () => {
+    render(<Index selectedSlide={31} />);
+    const link = screen.getByRole("link", { name: "Video story" });
+    expect(link.getAttribute("href")).toBe(orderVideoStory.url);
+    expect(link.getAttribute("href")).not.toBe(orderVideoHd.url);
+    expect(link.getAttribute("download")).toBe("nempo-slide-31-story.mp4");
   });
 });
