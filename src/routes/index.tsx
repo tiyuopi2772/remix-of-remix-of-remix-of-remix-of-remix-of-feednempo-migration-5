@@ -1084,6 +1084,18 @@ const newYearEvent = {
   minOrderUnit: "per orang",
 };
 
+/** Talent schedule for the New Year night, in running order; `highlight` marks the headline act. */
+export const newYearRundown: { start: string; end: string; name: string; note: string; highlight?: true; pause?: true }[] = [
+  { start: "18.10", end: "19.20", name: "Bajidor", note: `${newYearEvent.group} membuka malam pesta`, highlight: true },
+  { start: "19.20", end: "19.30", name: "Jeda Salat Isya", note: "Rehat sejenak", pause: true },
+  { start: "19.30", end: "20.00", name: "Bajidor", note: "Sesi kedua, panggung makin panas", highlight: true },
+  { start: "20.00", end: "20.30", name: `DJ ${newYearEvent.guest}`, note: "Set pembuka lantai dansa" },
+  { start: "20.30", end: "21.30", name: newYearEvent.band, note: "Live music sesi pertama" },
+  { start: "21.30", end: "22.00", name: `DJ ${newYearEvent.guest}`, note: "Set kedua, tempo naik" },
+  { start: "22.00", end: "23.00", name: newYearEvent.band, note: "Live music sesi kedua" },
+  { start: "23.00", end: "Selesai", name: newYearEvent.dj, note: "Pesta puncak menyambut 2027" },
+];
+
 /** Animated version of a slide, laid over the still so reduced motion and failed playback keep the design. */
 function SlideVideo({ src }: { src: string }) {
   const video = useRef<HTMLVideoElement | null>(null);
@@ -1195,6 +1207,42 @@ function MinOrderSlide({ number }: { number: number }) {
   );
 }
 
+function RundownSlide({ number }: { number: number }) {
+  const e = newYearEvent;
+  return (
+    <article className="feed-frame" aria-label={`Slide ${number}: Rundown ${e.title} ${e.subtitle} ${e.date}`}>
+      <div className="feed-slide feed-celebration feed-location feed-order feed-rundown">
+        <img className="feed-bg" src={orderBackground.url} alt="" width={2160} height={2880} fetchPriority="high" />
+        <header className="feed-celebration-header">
+          <SlideBrand />
+          <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
+        </header>
+        <div className="feed-rundown-title">
+          <small>{e.title} {e.subtitle} {e.year}</small>
+          <h2>Rundown <b>Malam Ini</b></h2>
+        </div>
+        <ol className="feed-rundown-list" aria-label="Rundown acara">
+          {newYearRundown.map((item) => (
+            <li key={item.start} className={item.highlight ? "feed-rundown-star" : item.pause ? "feed-rundown-pause" : undefined}>
+              <time>{item.start} <i>–</i> {item.end}</time>
+              <div>
+                <b>{item.name}</b>
+                <span>{item.note}</span>
+              </div>
+              {item.highlight ? <em>★ Sorotan Utama</em> : null}
+            </li>
+          ))}
+        </ol>
+        <div className="feed-location-info">
+          <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
+          <div className="feed-celebration-plate"><b>@ {e.venue}</b><p>{e.address}</p></div>
+        </div>
+        <p className="feed-location-contact">Info & reservasi <strong>{e.contact}</strong></p>
+      </div>
+    </article>
+  );
+}
+
 const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of the video for stories. */ story?: string }[] = [
   { title: "Tahun Baruan, Kamu ke Mana?", content: <NewYearSlide /> },
   { title: "Open Recruitment", content: <RecruitmentSlide /> },
@@ -1218,6 +1266,7 @@ const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
   { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} />, video: orderVideoHd.url, story: orderVideoStory.url },
+  { title: "Rundown New Year", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} /> },
 ];
 
 function FeedPage() {
