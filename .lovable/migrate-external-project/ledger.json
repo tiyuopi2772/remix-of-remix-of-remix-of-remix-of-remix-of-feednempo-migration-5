@@ -1,0 +1,103 @@
+{
+  "source": "github:tionmarketing-jpg/feednempo",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "TanStack Start (Lovable template), single route src/routes/index.tsx, feed slide viewer (31 slides)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "static assets (repo)",
+      "source": "public/downloads (31 JPEG), public/nempo-kopdar-pastel-bg.jpg, favicon.png",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "CDN assets",
+      "source": "59 src/assets/*.asset.json pointers owned by source Lovable project f4b00634-2507-4543-81e4-eaabd1821dda",
+      "outcome": "migrate (re-upload to this project)",
+      "status": "pending",
+      "next_action": "need the published URL of the source project (or the original files) to download the bytes; preview/CDN of the source returns 401"
+    },
+    {
+      "capability": "schema",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "records",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "auth identities",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "authorization",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "external providers",
+      "source": "Google Fonts stylesheet only",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "public endpoints, callbacks, webhooks",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schedules",
+      "source": "none detected",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "secrets",
+      "source": "no environment variables",
+      "outcome": "not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "cutover",
+      "source": "source published URL unknown",
+      "outcome": "user decision",
+      "status": "pending",
+      "next_action": "publish this project when ready"
+    },
+    {
+      "capability": "verification",
+      "source": "22 vitest tests pass, build OK; slide images in browser unverified until CDN assets are re-uploaded",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "re-check all slides after asset re-upload"
+    }
+  ]
+}
