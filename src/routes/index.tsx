@@ -67,6 +67,9 @@ import newYearVideoStory from "@/assets/nempo-slide-29-video-hp-story.mp4.asset.
 import orderVideo from "@/assets/nempo-slide-31-video-preview.mp4.asset.json";
 import orderVideoHd from "@/assets/nempo-slide-31-video-hd.mp4.asset.json";
 import orderVideoStory from "@/assets/nempo-slide-31-video-story.mp4.asset.json";
+import bajidorVideo from "@/assets/nempo-slide-32-video-preview.mp4.asset.json";
+import bajidorVideoHd from "@/assets/nempo-slide-32-video-hd.mp4.asset.json";
+import bajidorStill from "@/assets/newyear-bajidor-penari.jpg.asset.json";
 import memeAskAsset from "@/assets/nempo-ggs-meme-motor-catok.jpg.asset.json";
 import newYearBackground from "@/assets/newyear-neon-fireworks-hd.jpg.asset.json";
 import newYearRadjata from "@/assets/newyear-radjata.png.asset.json";
@@ -1203,19 +1206,17 @@ function RundownSlide({ number }: { number: number }) {
   return (
     <article className="feed-frame" aria-label={`Slide ${number}: Joged bareng ${newYearBajidor.act}, ${e.title} ${e.subtitle} ${e.date}`}>
       <div className="feed-slide feed-celebration feed-location feed-order feed-rundown">
-        <img className="feed-bg" src={orderBackground.url} alt="" width={2160} height={2880} fetchPriority="high" />
+        <img className="feed-bg" src={bajidorStill.url} alt="Dua penari Sunda berkebaya menari jaipong di panggung malam dengan kembang api" width={2160} height={2880} fetchPriority="high" />
+        <SlideVideo src={bajidorVideo.url} />
         <div className="feed-rundown-scrim" aria-hidden="true" />
         <header className="feed-celebration-header">
           <SlideBrand />
           <img className="feed-celebration-gsc" src={newYearGscLogo.url} alt="Good Story Cafe" width={100} height={100} />
         </header>
-        <div className="feed-rundown-title">
-          <small>{e.title} {e.subtitle} {e.year}</small>
-        </div>
         <div className="feed-rundown-hero">
+          <small>{e.title} {e.subtitle} {e.year}</small>
           <h2><span>Joged bareng</span> <b>{newYearBajidor.act}</b></h2>
-          <p>Habis {newYearBajidor.after}</p>
-          <div className="feed-rundown-start"><span>Mulai</span> <time dateTime={newYearBajidor.start.replace(".", ":")}>{newYearBajidor.start}</time></div>
+          <p>Habis {newYearBajidor.after} <i aria-hidden="true">·</i> <span>Mulai</span> <time dateTime={newYearBajidor.start.replace(".", ":")}>{newYearBajidor.start}</time></p>
         </div>
         <div className="feed-location-info">
           <time className="feed-celebration-plate" dateTime="2026-12-31">{e.date}</time>
@@ -1250,7 +1251,7 @@ const deck: { title: string; content: ReactNode; video?: string; /** 9:16 cut of
   { title: "New Year Celebration · GSC", content: <CelebrationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 1} />, video: newYearVideoHd.url, story: newYearVideoStory.url },
   { title: "Lokasi Good Story Cafe", content: <LocationSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 2} />, video: locationVideoHd.url },
   { title: "Minimal Order New Year", content: <MinOrderSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 3} />, video: orderVideoHd.url, story: orderVideoStory.url },
-  { title: "Joged Bareng Bajidor", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} /> },
+  { title: "Joged Bareng Bajidor", content: <RundownSlide number={MEME_FIRST_SLIDE + ggsMemes.length + 4} />, video: bajidorVideoHd.url },
 ];
 
 function FeedPage() {

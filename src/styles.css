@@ -1765,14 +1765,13 @@
 .feed-celebration .feed-order-card p { margin-top: calc(16 * var(--u)); font-family: var(--font-brand); font-size: calc(34 * var(--u)); font-weight: 600; line-height: 1.2; }
 
 /* Slide 32: New Year rundown. Scoped to .feed-rundown-*. */
-.feed-rundown-scrim { position: absolute; inset: 0 0 auto 0; height: calc(520 * var(--u)); background: linear-gradient(180deg, #03051ef2 0%, #03051ed9 55%, #03051e00 100%); pointer-events: none; }
-.feed-rundown-title { position: absolute; top: calc(204 * var(--u)); left: 0; right: 0; display: grid; justify-items: center; text-align: center; }
-.feed-rundown-title small { font-family: var(--font-brand); font-size: calc(26 * var(--u)); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
-.feed-rundown-hero { position: absolute; top: calc(330 * var(--u)); left: calc(96 * var(--u)); right: calc(96 * var(--u)); height: calc(800 * var(--u)); display: grid; align-content: center; justify-items: center; text-align: center; background: #060a2ee6; border: calc(2 * var(--u)) solid #6fc3ff55; border-radius: calc(36 * var(--u)); }
-.feed-celebration .feed-rundown-hero h2 { margin: 0; display: grid; justify-items: center; font-family: var(--ny-condensed); font-weight: 400; line-height: 1; text-transform: uppercase; }
-.feed-rundown-hero h2 span { font-size: calc(70 * var(--u)); letter-spacing: .06em; }
-.feed-rundown-hero h2 b { margin-top: calc(6 * var(--u)); font-size: calc(230 * var(--u)); font-weight: 400; letter-spacing: .02em; color: transparent; background: var(--ny-gold); background-clip: text; }
-.feed-celebration .feed-rundown-hero p { margin: calc(8 * var(--u)) 0 0; font-family: var(--font-brand); font-size: calc(44 * var(--u)); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #d6e4ff; }
-.feed-rundown-start { margin-top: calc(56 * var(--u)); padding-top: calc(44 * var(--u)); width: calc(520 * var(--u)); display: flex; align-items: baseline; justify-content: center; gap: calc(24 * var(--u)); border-top: calc(2 * var(--u)) solid #ffffff33; }
-.feed-rundown-start span { font-family: var(--font-brand); font-size: calc(36 * var(--u)); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--ny-sky); }
-.feed-rundown-start time { font-family: var(--ny-condensed); font-size: calc(120 * var(--u)); line-height: 1; letter-spacing: .02em; }
+.feed-rundown > .feed-celebration-video { z-index: 0; }
+.feed-rundown-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, #03051ecc 0%, #03051e00 17%, #03051e00 50%, #03051ee6 66%, #03051ef7 100%); pointer-events: none; }
+.feed-rundown-hero { position: absolute; top: calc(880 * var(--u)); left: calc(72 * var(--u)); right: calc(72 * var(--u)); display: grid; justify-items: center; text-align: center; }
+.feed-rundown-hero small { font-family: var(--font-brand); font-size: calc(24 * var(--u)); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
+.feed-celebration .feed-rundown-hero h2 { margin: calc(10 * var(--u)) 0 0; display: grid; justify-items: center; font-family: var(--ny-condensed); font-weight: 400; line-height: 1; text-transform: uppercase; }
+.feed-rundown-hero h2 span { font-size: calc(52 * var(--u)); letter-spacing: .08em; }
+.feed-rundown-hero h2 b { margin-top: calc(2 * var(--u)); font-size: calc(150 * var(--u)); font-weight: 400; letter-spacing: .02em; color: transparent; background: var(--ny-gold); background-clip: text; }
+.feed-celebration .feed-rundown-hero p { margin: calc(6 * var(--u)) 0 0; display: flex; align-items: baseline; gap: calc(14 * var(--u)); font-family: var(--font-brand); font-size: calc(34 * var(--u)); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #d6e4ff; }
+.feed-rundown-hero p i { font-style: normal; opacity: .6; }
+.feed-rundown-hero p time { font-weight: 800; color: #fff; }

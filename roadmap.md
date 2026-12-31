@@ -122,5 +122,5 @@
 # Slide 32: Joged bareng Bajidor
 - [x] Slide rundown talent 31 Des 2026, Bajidor ditonjolkan; gambar unduhan, tes, simpan.
 
-- [ ] Slide 32: video Bajidor dengan dua penari Sunda yang tampak asli (permintaan 31 Des 14.01)
+- [x] Slide 32: video Bajidor dengan dua penari Sunda yang tampak asli (permintaan 31 Des 14.01)
 - [x] Slide 32 diubah jadi khusus Bajidor: "Joged bareng Bajidor, habis Magrib, mulai 18.00", tanpa pengisi lain.
